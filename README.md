@@ -1,5 +1,5 @@
 ### Hi there 👋
-
+Open sharing is but an illusion; in the end, humanity is destined for ruin.
 <!--
 **srt180/srt180** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
