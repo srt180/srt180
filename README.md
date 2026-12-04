@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=srt180&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Roast 评分卡](https://ghfind.com/api/card/mini/srt180?lang=zh)](https://ghfind.com/u/srt180?ref=badge)
 
